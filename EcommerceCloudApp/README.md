@@ -1,9 +1,17 @@
 # 🛒 GoMart - Ghana's Premier E-commerce Platform
 
-[![GitHub Repository](https://img.shields.io/badge/GitHub-GoMart-blue?style=flat-square&logo=github)](https://github.com/fejiro0/ca_10211100297.git)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-GoMart-blue?style=flat-square&logo=github)](https://github.com/F8NIRBJ057/ca_10022200180.git)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GoMart-green?style=flat-square)](https://gomartgh.onrender.com/)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-green?style=flat-square&logo=node.js)](https://nodejs.org/)
 [![MongoDB](https://img.shields.io/badge/Database-MongoDB-green?style=flat-square&logo=mongodb)](https://mongodb.com/)
 [![Next.js](https://img.shields.io/badge/Frontend-Next.js-black?style=flat-square&logo=next.js)](https://nextjs.org/)
+
+## 👤 Author Information
+
+**Name:** Maureen Amago  
+**Roll Number:** 10022200180  
+**GitHub Repository:** [https://github.com/F8NIRBJ057/ca_10022200180.git](https://github.com/F8NIRBJ057/ca_10022200180.git)  
+**Live Application:** [https://gomartgh.onrender.com/](https://gomartgh.onrender.com/)
 
 ## 🌟 Project Overview
 
@@ -11,7 +19,8 @@ GoMart is an innovative, comprehensive e-commerce platform designed specifically
 
 ## 📁 Repository Information
 
-**Repository:** [GoMart E-commerce App](https://github.com/fejiro0/ca_10211100297.git)  
+**Repository:** [GoMart E-commerce App](https://github.com/F8NIRBJ057/ca_10022200180.git)  
+**Live URL:** [https://gomartgh.onrender.com/](https://gomartgh.onrender.com/)  
 **Technology:** Full-stack JavaScript (Node.js + Next.js)  
 **Database:** MongoDB Atlas with Prisma ORM
 
@@ -33,6 +42,27 @@ GoMart is an innovative, comprehensive e-commerce platform designed specifically
 - Vendor management system
 - Payment processing
 - Shipping and delivery tracking
+
+### 👥 User Roles & Permissions
+
+**Regular Users:**
+- Can create an account and sign in
+- Can browse and view all products
+- Can add products to cart and make purchases
+- Can view their own orders and profile
+
+**Admin Access:**
+- **Admin Credentials:**
+  - Email: `admin@gmail.com`
+  - Password: `12345`
+- **Admin Permissions:**
+  - View all products
+  - Create new products
+  - Edit existing products
+  - Delete products
+  - Update product information
+  - Manage categories
+  - Full system administration access
 
 ### 🤖 Innovative Features (Future Phases)
 - AI-powered product recommendations
@@ -93,8 +123,8 @@ EcommerceCloudApp/
 
 ### Clone Repository
 ```bash
-git clone https://github.com/fejiro0/ca_10211100297.git
-cd ca_10211100297/EcommerceCloudApp
+git clone https://github.com/F8NIRBJ057/ca_10022200180.git
+cd ca_10022200180/EcommerceCloudApp
 ```
 
 ### Project Setup
@@ -150,6 +180,21 @@ cd ca_10211100297/EcommerceCloudApp
    ```
    
    The application will be available at `http://localhost:3000`
+
+## 🔐 Admin Access
+
+To access the admin panel and manage products:
+
+1. Navigate to the login page
+2. Use the following admin credentials:
+   - **Email:** `admin@gmail.com`
+   - **Password:** `12345`
+3. Once logged in as admin, you will have access to:
+   - Product management (Create, Read, Update, Delete)
+   - Category management
+   - Full administrative controls
+
+**Note:** Regular users can create accounts, browse products, and make purchases, but only the admin account has permission to manage products and system settings.
 
 ## 📋 MongoDB Atlas Setup Guide
 
